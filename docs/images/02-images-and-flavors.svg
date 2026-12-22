@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="Images: three layers, one harness per machine"><title>Images: three layers, one harness per machine</title>
+<style>
+.t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1f2328;white-space:pre}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.s{fill:#59636e}
+.okt{fill:#1a7f37}.badt{fill:#cf222e}
+.host{fill:#f6f8fa;stroke:#d1d9e0}
+.pod{fill:#ffffff;stroke:#d1d9e0}
+.guest{fill:#ddf4ff;stroke:#218bff}
+.ctr{fill:#dafbe1;stroke:#2da44e}
+.agent{fill:#fbefff;stroke:#a475f9}
+.secret{fill:#fff8c5;stroke:#bf8700}
+.build{fill:#fff1e5;stroke:#fb8f44}
+.bad{fill:#ffebe9;stroke:#cf222e}
+.ok{fill:#dafbe1;stroke:#1a7f37}
+.badge{fill:#cf222e;stroke:none}.t.badget{fill:#ffffff}
+.ln{stroke:#59636e;fill:none;stroke-width:1.5}
+.ah{fill:#59636e}
+@media (prefers-color-scheme: dark){
+.t{fill:#e6edf3}.s{fill:#9198a1}
+.okt{fill:#3fb950}.badt{fill:#f85149}
+.host{fill:#151b23;stroke:#3d444d}
+.pod{fill:#0d1117;stroke:#3d444d}
+.guest{fill:#0c2d6b;stroke:#4493f8}
+.ctr{fill:#0f2f1c;stroke:#3fb950}
+.agent{fill:#2b1a4a;stroke:#ab7df8}
+.secret{fill:#3a2f00;stroke:#d29922}
+.build{fill:#3d1e00;stroke:#f0883e}
+.bad{fill:#3c0f12;stroke:#f85149}
+.ok{fill:#0f2f1c;stroke:#3fb950}
+.badge{fill:#da3633}
+.ln{stroke:#9198a1}.ah{fill:#9198a1}
+}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<text class="t" x="20" y="34" font-size="20" font-weight="700" text-anchor="start">Images: three layers, one harness per machine</text>
+<text class="t s" x="20" y="56" font-size="13" font-weight="400" text-anchor="start">The harness is built into the base. Flavors and project images never name it, so FROM sideyard-podman works anywhere.</text>
+<rect class="pod" x="280" y="76" width="400" height="58" rx="10" stroke-width="1.5"/>
+<text class="t m" x="480" y="99" font-size="12.5" font-weight="400" text-anchor="middle">registry.fedoraproject.org/fedora:45</text>
+<text class="t s" x="480" y="120" font-size="12" font-weight="400" text-anchor="middle">followed by tag · its image ID is part of the base hash</text>
+<path class="ln" d="M480,134 L480,162" marker-end="url(#a)"/>
+<rect class="agent" x="230" y="164" width="500" height="92" rx="10" stroke-width="1.5"/>
+<text class="t m" x="480" y="188" font-size="14" font-weight="700" text-anchor="middle">sideyard-base</text>
+<text class="t" x="480" y="208" font-size="12.5" font-weight="400" text-anchor="middle">agent harness (pinned in harness.toml) · git · node · entrypoint</text>
+<text class="t s m" x="480" y="228" font-size="11.5" font-weight="400" text-anchor="middle">label sideyard.harness = claude | opencode</text>
+<text class="t s m" x="480" y="246" font-size="11.5" font-weight="400" text-anchor="middle">label sideyard.context = hash of every file in the context</text>
+<rect class="secret" x="770" y="164" width="170" height="92" rx="10" stroke-width="1.5"/>
+<text class="t m" x="785" y="188" font-size="12.5" font-weight="700" text-anchor="start">config.toml</text>
+<text class="t m" x="785" y="210" font-size="11.5" font-weight="400" text-anchor="start">harness = &quot;claude&quot;</text>
+<text class="t m" x="785" y="228" font-size="11.5" font-weight="400" text-anchor="start">        | &quot;opencode&quot;</text>
+<text class="t s" x="785" y="246" font-size="11.5" font-weight="400" text-anchor="start">no default</text>
+<path class="ln" d="M770,210 L732,210" marker-end="url(#a)"/>
+<rect class="pod" x="20" y="164" width="190" height="92" rx="10" stroke-width="1.5"/>
+<text class="t s" x="34" y="186" font-size="12" font-weight="400" text-anchor="start">Rebuilt only when the hash</text>
+<text class="t s" x="34" y="204" font-size="12" font-weight="400" text-anchor="start">changes. Fixes from Fedora:</text>
+<text class="t s" x="34" y="222" font-size="12" font-weight="400" text-anchor="start">image build --all --pull</text>
+<path class="ln" d="M480,256 L480,272 L165,272 L165,298" marker-end="url(#a)"/>
+<rect class="ctr" x="20" y="300" width="290" height="176" rx="10" stroke-width="1.5"/>
+<text class="t" x="38" y="326" font-size="14" font-weight="700" text-anchor="start">plain</text>
+<text class="t s" x="38" y="346" font-size="12" font-weight="400" text-anchor="start">the base itself</text>
+<text class="t" x="38" y="384" font-size="12" font-weight="600" text-anchor="start">Linux</text>
+<rect class="ok" x="90" y="366" width="125.5" height="28" rx="6" stroke-width="1.5"/>
+<text class="t" x="101" y="384.5" font-size="12" font-weight="400" text-anchor="start">no capabilities</text>
+<text class="t" x="38" y="418" font-size="12" font-weight="600" text-anchor="start">macOS</text>
+<rect class="ok" x="90" y="400" width="125.5" height="28" rx="6" stroke-width="1.5"/>
+<text class="t" x="101" y="418.5" font-size="12" font-weight="400" text-anchor="start">no capabilities</text>
+<text class="t s" x="38" y="448" font-size="11.5" font-weight="400" text-anchor="start">for CLI toolchains</text>
+<path class="ln" d="M165,476 L165,498" marker-end="url(#a)"/>
+<rect class="pod" x="20" y="500" width="290" height="56" rx="10" stroke-width="1.5"/>
+<text class="t m" x="165" y="523" font-size="12.5" font-weight="400" text-anchor="middle">&lt;project&gt;-sideyard:latest</text>
+<text class="t s" x="165" y="542" font-size="11.5" font-weight="400" text-anchor="middle">own toolchain, kept in the project&#x27;s repo</text>
+<path class="ln" d="M480,256 L480,298" marker-end="url(#a)"/>
+<rect class="ctr" x="335" y="300" width="290" height="176" rx="10" stroke-width="1.5"/>
+<text class="t m" x="353" y="326" font-size="14" font-weight="700" text-anchor="start">sideyard-browser</text>
+<text class="t s" x="353" y="346" font-size="12" font-weight="400" text-anchor="start">+ Brave, desktop, noVNC</text>
+<text class="t" x="353" y="384" font-size="12" font-weight="600" text-anchor="start">Linux</text>
+<rect class="ok" x="405" y="366" width="125.5" height="28" rx="6" stroke-width="1.5"/>
+<text class="t" x="416" y="384.5" font-size="12" font-weight="400" text-anchor="start">no capabilities</text>
+<text class="t" x="353" y="418" font-size="12" font-weight="600" text-anchor="start">macOS</text>
+<rect class="ok" x="405" y="400" width="125.5" height="28" rx="6" stroke-width="1.5"/>
+<text class="t" x="416" y="418.5" font-size="12" font-weight="400" text-anchor="start">no capabilities</text>
+<text class="t s" x="353" y="448" font-size="11.5" font-weight="400" text-anchor="start">noVNC on 127.0.0.1, VNC password</text>
+<text class="t s" x="353" y="464" font-size="11.5" font-weight="400" text-anchor="start">so a web page can&#x27;t drive it</text>
+<path class="ln" d="M480,476 L480,498" marker-end="url(#a)"/>
+<rect class="pod" x="335" y="500" width="290" height="56" rx="10" stroke-width="1.5"/>
+<text class="t m" x="480" y="523" font-size="12.5" font-weight="400" text-anchor="middle">&lt;project&gt;-sideyard:latest</text>
+<text class="t s" x="480" y="542" font-size="11.5" font-weight="400" text-anchor="middle">own toolchain, kept in the project&#x27;s repo</text>
+<path class="ln" d="M480,256 L480,272 L795,272 L795,298" marker-end="url(#a)"/>
+<rect class="ctr" x="650" y="300" width="290" height="176" rx="10" stroke-width="1.5"/>
+<text class="t m" x="668" y="326" font-size="14" font-weight="700" text-anchor="start">sideyard-podman</text>
+<text class="t s" x="668" y="346" font-size="12" font-weight="400" text-anchor="start">+ a container runtime for tests</text>
+<text class="t" x="668" y="384" font-size="12" font-weight="600" text-anchor="start">Linux</text>
+<rect class="bad" x="720" y="366" width="160.0" height="28" rx="6" stroke-width="1.5"/>
+<text class="t" x="731" y="384.5" font-size="12" font-weight="400" text-anchor="start">privileged (8 flags)</text>
+<text class="t" x="668" y="418" font-size="12" font-weight="600" text-anchor="start">macOS</text>
+<rect class="ok" x="720" y="400" width="104.80000000000001" height="28" rx="6" stroke-width="1.5"/>
+<text class="t" x="731" y="418.5" font-size="12" font-weight="400" text-anchor="start">unprivileged</text>
+<text class="t s" x="668" y="448" font-size="11.5" font-weight="400" text-anchor="start">Linux: root only in init hooks</text>
+<text class="t s" x="668" y="464" font-size="11.5" font-weight="400" text-anchor="start">macOS: runs on the guest&#x27;s podman</text>
+<path class="ln" d="M795,476 L795,498" marker-end="url(#a)"/>
+<rect class="pod" x="650" y="500" width="290" height="56" rx="10" stroke-width="1.5"/>
+<text class="t m" x="795" y="523" font-size="12.5" font-weight="400" text-anchor="middle">&lt;project&gt;-sideyard:latest</text>
+<text class="t s" x="795" y="542" font-size="11.5" font-weight="400" text-anchor="middle">own toolchain, kept in the project&#x27;s repo</text></svg>
